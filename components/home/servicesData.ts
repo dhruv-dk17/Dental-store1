@@ -1,4 +1,5 @@
 import { Sparkles, Shield, Award, Layers, LucideIcon } from "lucide-react";
+import { assetPath } from "../../lib/asset";
 
 export interface ServiceStory {
   patientName: string;
@@ -55,7 +56,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "₹8,000 / tooth",
     duration: "2 Sessions",
     description: "Premium ultra-thin custom eMax porcelain layers crafted to reshape, brighten, and align your smile with perfect facial symmetry.",
-    image: "/services/veneers.png",
+    image: assetPath("/services/veneers.png"),
     benefits: ["Zero dental pain", "Highly stain resistant", "Facial symmetry matched"],
     iconName: "Sparkles",
     story: {
@@ -121,7 +122,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "Starting from ₹25,000",
     duration: "Multi-stage",
     description: "Swiss & German titanium bone-integrated tooth replacements. Fully computer-guided surgical placing with natural ceramic crowns.",
-    image: "/services/implants.png",
+    image: assetPath("/services/implants.png"),
     benefits: ["Lifetime stability", "Preserves jaw structure", "Natural chewing pressure"],
     iconName: "Shield",
     story: {
@@ -187,7 +188,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "₹7,000",
     duration: "45 Minutes",
     description: "Advanced cool-light laser bleaching. Instantly lifts teeth 4-8 shades lighter in a single visit with customized zero-sensitivity formula.",
-    image: "/services/whitening.png",
+    image: assetPath("/services/whitening.png"),
     benefits: ["Instant results", "Enamel safe", "Includes post-care kit"],
     iconName: "Award",
     story: {
@@ -253,7 +254,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "₹4,000",
     duration: "Single Visit",
     description: "State-of-the-art apex locators and computerized rotary endodontics. Resolves deep pain in a single, comfortable, sterile session.",
-    image: "/services/rct.png",
+    image: assetPath("/services/rct.png"),
     benefits: ["100% Pain-free rotary", "Save natural tooth", "Biocompatible seal"],
     iconName: "Layers",
     story: {
@@ -319,7 +320,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "Custom Quote",
     duration: "6 - 12 Months",
     description: "Virtually invisible transparent thermoplastic orthodontic shells. Custom computerized 3D smile alignment tracking scans.",
-    image: "/services/aligners.png",
+    image: assetPath("/services/aligners.png"),
     benefits: ["Removable structure", "No metal brackets", "Predictable digital path"],
     iconName: "Sparkles",
     story: {
@@ -385,7 +386,7 @@ export const SERVICES_DATA: ServiceData[] = [
     price: "₹1,500",
     duration: "30 Minutes",
     description: "Advanced Piezoelectric scaling that eliminates hard plaque, dental calculus, and smoking stains without scraping enamel.",
-    image: "/services/scaling.png",
+    image: assetPath("/services/scaling.png"),
     benefits: ["Restores gum health", "Banishes bad breath", "Includes air polishing"],
     iconName: "Award",
     story: {

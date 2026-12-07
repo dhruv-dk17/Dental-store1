@@ -8,6 +8,7 @@ import Header from "../../components/layout/header";
 import Footer from "../../components/layout/footer";
 import MobileCTA from "../../components/layout/mobile-cta";
 import Button from "../../components/ui/button";
+import { assetPath } from "../../lib/asset";
 
 export default function DoctorPage() {
   const router = useRouter();
@@ -51,7 +52,7 @@ export default function DoctorPage() {
               
               <div className="relative h-[480px] md:h-[600px] w-full rounded-2xl overflow-hidden shadow-luxury border border-brand-teal/10 group">
                 <Image
-                  src="/images/dr-mansi.jpg"
+                  src={assetPath("/images/dr-mansi.jpg")}
                   alt="Dr. Mansi Mehta - Chief Surgeon at Master Smiles"
                   fill
                   sizes="(max-width: 768px) 100vw, 40vw"

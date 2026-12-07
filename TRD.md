@@ -310,7 +310,7 @@ export function BeforeAfterSlider({ beforeImg, afterImg, categoryLabel }: Before
       {/* Before Image (Clip Path Overlay) */}
       <div 
         className="absolute top-0 left-0 h-full w-full overflow-hidden transition-all duration-75"
-        style={{ clipPath: `polygon(0 0, ${sliderPosition}% 0, ${sliderPosition}% 100%, 0 100%)` }}
+        style={ { clipPath: `polygon(0 0, ${sliderPosition}% 0, ${sliderPosition}% 100%, 0 100%)` } }
       >
         <img src={beforeImg} alt="Before treatment" className="absolute top-0 left-0 w-full h-full object-cover" />
         <div className="absolute bottom-4 left-4 bg-gray-900 text-white font-semibold text-xs px-3 py-1.5 rounded-md uppercase tracking-wider shadow">Before</div>
@@ -319,7 +319,7 @@ export function BeforeAfterSlider({ beforeImg, afterImg, categoryLabel }: Before
       {/* Slide Handle Divider Bar */}
       <div 
         className="absolute top-0 bottom-0 w-1 bg-white cursor-ew-resize"
-        style={{ left: `${sliderPosition}%`, transform: 'translateX(-50%)' }}
+        style={ { left: `${sliderPosition}%`, transform: 'translateX(-50%)' } }
       >
         {/* Handle circle */}
         <div className="absolute top-1/2 left-1/2 w-8 h-8 -translate-x-1/2 -translate-y-1/2 bg-white border-2 border-[#0F9F90] rounded-full shadow-lg flex items-center justify-center">

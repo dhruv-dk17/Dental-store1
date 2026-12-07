@@ -9,6 +9,7 @@ import { Award, GraduationCap, CheckCircle2, Heart } from "lucide-react";
 import Button from "../ui/button";
 import Tilt3DCard from "../animations/Tilt3DCard";
 import KineticCounter from "../animations/KineticCounter";
+import { assetPath } from "../../lib/asset";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -57,7 +58,7 @@ export default function Doctor() {
 
                 <div className="relative h-[480px] md:h-[550px] w-full rounded-2xl overflow-hidden shadow-luxury border border-brand-teal/10 group">
                   <Image
-                    src="/images/dr-mansi.jpg"
+                    src={assetPath("/images/dr-mansi.jpg")}
                     alt="Dr. Mansi Mehta - Chief Surgeon at Master Smiles Dental Art"
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"

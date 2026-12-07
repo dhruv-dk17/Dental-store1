@@ -8,6 +8,7 @@ import BeforeAfterSlider from "../ui/before-after-slider";
 import { Sparkles, Calendar, ShieldCheck } from "lucide-react";
 import Button from "../ui/button";
 import Tilt3DCard from "../animations/Tilt3DCard";
+import { assetPath } from "../../lib/asset";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,8 +19,8 @@ const TRANSFORMATIONS = [
     procedure: "8 Custom eMax Porcelain Veneers",
     doctorNotes:
       "Patient presented with chipped incisal edges, minor gaps, and enamel discoloration. Restored with ultra-thin 0.3mm porcelain veneers matched to facial dimensions.",
-    beforeImg: "/images/before-veneers.jpg",
-    afterImg: "/images/after-veneers.jpg",
+    beforeImg: assetPath("/images/before-veneers.jpg"),
+    afterImg: assetPath("/images/after-veneers.jpg"),
     beforeLabel: "Chipped & Discolored",
     afterLabel: "Symmetrical eMax Smile",
     stats: "Completed in 2 Sessions",
@@ -30,8 +31,8 @@ const TRANSFORMATIONS = [
     procedure: "Swiss Straumann Implant + Ceramic Crown",
     doctorNotes:
       "Restoration of a missing premolar tooth. Utilized guided keyhole surgery for precise implant loading and natural porcelain crown matching adjacent enamel hue.",
-    beforeImg: "/services/implants.png",
-    afterImg: "/services/veneers.png",
+    beforeImg: assetPath("/services/implants.png"),
+    afterImg: assetPath("/services/veneers.png"),
     beforeLabel: "Missing Premolar Plan",
     afterLabel: "German Ceramic Crown",
     stats: "Lifetime Warranty",

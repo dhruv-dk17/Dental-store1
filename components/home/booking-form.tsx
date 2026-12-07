@@ -126,6 +126,24 @@ export default function BookingForm() {
 
     setIsLoading(true);
 
+    const buildClientFallback = () => {
+      const appointmentId = `APT-${Date.now().toString().slice(-6)}`;
+      const msg = [
+        `Hello Dr. Mansi (Master Smiles Dental Art),`,
+        `I would like to book an appointment:`,
+        `• Reference: ${appointmentId}`,
+        `• Name: ${formData.name}`,
+        `• Phone: ${formData.phone}`,
+        `• Treatment: ${formData.service}`,
+        `• Preferred Date: ${formData.date}`,
+        `• Preferred Slot: ${formData.time}`,
+      ].join("\n");
+      return {
+        appointmentId,
+        whatsappLink: `https://wa.me/919022024121?text=${encodeURIComponent(msg)}`,
+      };
+    };
+
     try {
       const response = await fetch("/api/appointments", {
         method: "POST",
@@ -133,24 +151,32 @@ export default function BookingForm() {
         body: JSON.stringify(formData),
       });
 
-      const data = await response.json();
-
-      if (response.ok && data.success) {
-        setSuccessData({
-          appointmentId: data.appointmentId,
-          whatsappLink: data.whatsappLink,
-        });
-        
-        // Autoredirect to WhatsApp after a 3 second delay
-        setTimeout(() => {
-          window.open(data.whatsappLink, "_blank");
-        }, 3000);
-      } else {
-        setErrorMsg(data.error || "An error occurred. Please try again.");
+      if (response.ok) {
+        const data = await response.json();
+        if (data.success) {
+          setSuccessData({
+            appointmentId: data.appointmentId,
+            whatsappLink: data.whatsappLink,
+          });
+          setTimeout(() => {
+            window.open(data.whatsappLink, "_blank");
+          }, 2500);
+          return;
+        }
       }
-    } catch (err) {
-      console.error("Booking submit error:", err);
-      setErrorMsg("Network error. Please try again.");
+
+      // Static hosting fallback (e.g., GitHub Pages)
+      const fallback = buildClientFallback();
+      setSuccessData(fallback);
+      setTimeout(() => {
+        window.open(fallback.whatsappLink, "_blank");
+      }, 2500);
+    } catch {
+      const fallback = buildClientFallback();
+      setSuccessData(fallback);
+      setTimeout(() => {
+        window.open(fallback.whatsappLink, "_blank");
+      }, 2500);
     } finally {
       setIsLoading(false);
     }

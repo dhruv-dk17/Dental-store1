@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowDown, Calendar, Sparkles } from "lucide-react";
 import Button from "./ui/button";
+import { assetPath } from "../lib/asset";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -70,7 +71,7 @@ export default function HeroScrollSequence() {
     const loadFrame = (index1Based: number, isFirst = false) => {
       const img = new Image();
       const frameIndex = String(index1Based).padStart(3, "0");
-      img.src = `/hero-sequence/ezgif-frame-${frameIndex}.jpg`;
+      img.src = assetPath(`/hero-sequence/ezgif-frame-${frameIndex}.jpg`);
 
       const onDone = () => {
         if (!mounted) return;

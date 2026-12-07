@@ -9,6 +9,7 @@ import Header from "../../components/layout/header";
 import Footer from "../../components/layout/footer";
 import MobileCTA from "../../components/layout/mobile-cta";
 import Button from "../../components/ui/button";
+import { assetPath } from "../../lib/asset";
 
 interface CaseStudy {
   id: number;
@@ -31,8 +32,8 @@ const TRANSFORMATIONS: CaseStudy[] = [
     title: "Full Cosmetic Smile Makeover",
     procedure: "8 Custom eMax Porcelain Veneers",
     doctorNotes: "Patient presented with severe enamel chips, intrinsic tetracycline stains, and minor gaps. Reshaped and brightened using ultra-thin lithium disilicate porcelain veneers matched perfectly to facial dimensions for harmonious symmetry.",
-    beforeImg: "/images/before-veneers.jpg",
-    afterImg: "/images/after-veneers.jpg",
+    beforeImg: assetPath("/images/before-veneers.jpg"),
+    afterImg: assetPath("/images/after-veneers.jpg"),
     beforeLabel: "Chipped & Discolored",
     afterLabel: "Symmetrical eMax Smile",
     stats: "Swiss eMax Porcelain",
@@ -44,8 +45,8 @@ const TRANSFORMATIONS: CaseStudy[] = [
     title: "Dental Implant Restoration",
     procedure: "German Titanium Implant + Crown",
     doctorNotes: "Restoration of a missing lower premolar. Used virtual implant planning software to place a Grade 5 titanium implant fixture without flap incisions. Completed restoration with a zirconia custom abutment and ceramic crown.",
-    beforeImg: "/services/implants.png",
-    afterImg: "/services/veneers.png",
+    beforeImg: assetPath("/services/implants.png"),
+    afterImg: assetPath("/services/veneers.png"),
     beforeLabel: "Guided Implant Plan",
     afterLabel: "Zirconia Crown Integrated",
     stats: "Biocompatible Titanium",
@@ -57,8 +58,8 @@ const TRANSFORMATIONS: CaseStudy[] = [
     title: "Clear Aligner Therapy",
     procedure: "Custom Digitally Guided Aligners",
     doctorNotes: "Correction of complex dental crowding and anterior open bite. Utilized high-precision computerized aligners to apply calculated physiological forces. Restored proper bite alignment and facial profile contour.",
-    beforeImg: "/services/aligners.png",
-    afterImg: "/images/after-veneers.jpg",
+    beforeImg: assetPath("/services/aligners.png"),
+    afterImg: assetPath("/images/after-veneers.jpg"),
     beforeLabel: "Aligner Mapping",
     afterLabel: "Perfect Symmetrical Arch",
     stats: "Computer-Guided Aligners",
@@ -70,8 +71,8 @@ const TRANSFORMATIONS: CaseStudy[] = [
     title: "Single-Visit Laser Bleaching",
     procedure: "Clinical Strength Laser Whitening",
     doctorNotes: "Correction of deep coffee, tea, and tobacco intrinsic organic staining. Applied medical-grade 35% Hydrogen Peroxide gel catalyzed with soft cold-laser activation, avoiding thermal tooth nerve irritation.",
-    beforeImg: "/images/before-veneers.jpg",
-    afterImg: "/services/whitening.png",
+    beforeImg: assetPath("/images/before-veneers.jpg"),
+    afterImg: assetPath("/services/whitening.png"),
     beforeLabel: "Intrinsic Stains (Vita C3)",
     afterLabel: "8 Shades Brighter (Vita B1)",
     stats: "Non-Invasive Laser",
